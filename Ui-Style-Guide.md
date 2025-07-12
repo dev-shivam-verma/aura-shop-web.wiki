@@ -1,7 +1,7 @@
 # Design Guideline
 [Material UI (Google)](https://mui.com/material-ui/getting-started/)
 
-# Colours 
+# Colors
 1. Primary - #0096D6
 2. Background - #F9F9F9
 3. Accent - #FFD700
