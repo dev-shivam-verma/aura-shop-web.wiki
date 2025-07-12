@@ -1,4 +1,4 @@
-# Design Guideline used 
+# Design Guideline
 [Material UI (Google)](https://mui.com/material-ui/getting-started/)
 
 # Colours 
